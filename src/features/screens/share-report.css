@@ -1,0 +1,142 @@
+.share-preview {
+  width: 100%;
+  margin-bottom: 12px;
+}
+dialog.share-report {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: #f5f7f5;
+  color: #17251e;
+  overscroll-behavior: contain;
+}
+.share-report::backdrop {
+  background: #f5f7f5;
+}
+body:has(.share-report[open]) {
+  overflow: hidden;
+}
+.share-inner {
+  max-width: 480px;
+  margin: auto;
+  padding: calc(8px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));
+}
+.share-inner header,
+.share-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.share-inner header {
+  justify-content: space-between;
+  color: #165740;
+  margin-bottom: 12px;
+}
+.share-card {
+  background: linear-gradient(115deg, #104634, #19634e);
+  color: white;
+  border-radius: 22px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.share-card p,
+.share-card small {
+  font-size: 14px;
+  color: #dcf5e7;
+  margin: 0;
+  display: block;
+}
+.share-card h2 {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 20px 0 0;
+}
+.share-card strong {
+  display: block;
+  font-size: clamp(25px, 8vw, 38px);
+  letter-spacing: -0.04em;
+  margin: 2px 0 8px;
+}
+.share-tabs {
+  display: flex;
+  background: #e4eee8;
+  border-radius: 14px;
+  padding: 4px;
+  margin: 16px 0;
+}
+.share-tabs button {
+  flex: 1;
+  background: transparent;
+  color: #165740;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 11px;
+}
+.share-tabs [aria-pressed='true'] {
+  background: white;
+  box-shadow: 0 1px 4px #16453217;
+}
+.share-split {
+  background: white;
+  border: 1px solid #dae6de;
+  border-radius: 20px;
+  padding: 16px;
+}
+.share-ring {
+  width: min(46vw, 194px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 4px auto 16px;
+  display: grid;
+  place-items: center;
+}
+.share-ring::before {
+  content: '';
+  width: 67%;
+  height: 67%;
+  border-radius: 50%;
+  background: white;
+}
+.share-line {
+  font-size: 15px;
+  padding: 9px 0;
+}
+.share-line + .share-line {
+  border-top: 1px solid #edf1ee;
+}
+.share-line i {
+  width: 11px;
+  height: 11px;
+  flex: none;
+  border-radius: 50%;
+}
+.share-line span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.share-line strong {
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .share-split {
+    animation: share-appear 0.36s ease-out;
+  }
+  @keyframes share-appear {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+}
+dialog.share-report[open] {
+  display: block;
+  overflow-y: auto;
+  touch-action: pan-y;
+}

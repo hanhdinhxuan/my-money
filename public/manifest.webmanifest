@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Tiền của tôi",
+  "short_name": "Tiền của tôi",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#165740",
+  "background_color": "#F5F7F5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

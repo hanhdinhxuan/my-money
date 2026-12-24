@@ -1,0 +1,25 @@
+node_modules/
+dist/
+artifacts/
+playwright-report/
+test-results/
+.DS_Store
+
+# Android
+android/.gradle/
+android/**/build/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+release/*
+!release/version.json
+
+# Signing material must never be committed.
+*.jks
+*.keystore
+*.p12
+signing.properties
+
+# Kotlin session files
+android/.kotlin/

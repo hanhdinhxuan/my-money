@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tiền của tôi</string>
+    <string name="title_activity_main">Tiền của tôi</string>
+    <string name="package_name">vn.tiencuatoi.app</string>
+    <string name="custom_url_scheme">vn.tiencuatoi.app</string>
+    <string name="dialog_confirm">Xác nhận</string>
+    <string name="dialog_cancel">Hủy</string>
+    <string name="dialog_understood">Đã hiểu</string>
+</resources>
