@@ -1386,8 +1386,12 @@ dd {
   overflow-wrap: normal;
 }
 @media (max-width: 350px) {
+  /* Leave the full column to the label, so doubled text still fits in Roboto. */
+  .bottom-nav button {
+    padding-inline: 0;
+  }
   .bottom-nav .add-nav {
-    margin-inline: 2px;
+    margin-inline: 0;
   }
 }
 

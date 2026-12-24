@@ -37,6 +37,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps
+      - name: Use Roboto as the system font, as on Android
+        run: |
+          sudo apt-get install -y fonts-roboto
+          sudo cp .github/fonts.conf /etc/fonts/local.conf
+          fc-cache -f
       - run: npm run build
       # @perf asserts wall-clock budgets, which shared runners cannot hold reliably.
       - run: npx playwright test --grep-invert @perf --shard=${{ matrix.shard }}/3
